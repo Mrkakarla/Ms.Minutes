@@ -1,0 +1,37 @@
+[assistant]
+name = "Siri"
+wake_phrase = "Hey Siri" # intended phrase; detection remains disabled until verified
+
+[ai]
+provider = "ollama"
+enabled = true
+cloud_enabled = false
+
+[ai.ollama]
+host = "http://127.0.0.1:11434"
+primary_model = "nova-qwen:latest"
+fallback_model = "qwen3:1.7b"
+think = false
+max_tokens = 160
+temperature_chat = 0.5
+temperature_intent = 0.1
+context_window = 4096
+history_turns = 6
+keep_alive = "15m"
+preload_model = false
+request_timeout_s = 20
+auto_start_ollama = false
+
+[ai.ollama.pinned_digests]
+
+[ui]
+theme = "dark"
+reduced_motion = false
+max_fps = 60
+idle_fps = 30
+
+[tts]
+backend = "sapi"
+voice_name = "Microsoft Zira Desktop"
+rate = 0
+volume = 100

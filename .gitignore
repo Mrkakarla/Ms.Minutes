@@ -1,0 +1,42 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local runtime data
+*.log
+logs/
+*.db
+*.sqlite
+*.sqlite3
+config.toml
+user-config.toml
+
+# Build and packaging output
+build/
+dist/
+*.spec
+installer-output/
+
+# Local models and generated assets
+models/
+*.gguf
+*.safetensors
+*.onnx
+assets/generated/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and environment variables
+.env
+.env.*
+
+# Generated build output
+.dist/
